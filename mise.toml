@@ -2,7 +2,7 @@
 # zsh itself is not available from mise: use the system zsh (macOS) or the zsh package (Linux).
 [tools]
 jq = "1.8.2"
-lefthook = "2.2.2"
+lefthook = "2.2.4"
 # A newer or older ShellCheck flags different things.
 shellcheck = "0.11.0"
 shfmt = "3.14.1"
